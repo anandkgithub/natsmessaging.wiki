@@ -1,0 +1,16 @@
+Welcome to the natsmessaging wiki!
+
+Simple NATS messaging using Java spring boot for Exception Framework 
+
+
+
+Installation NATS
+
+The NATS Server is highly optimized and its binary is very compact (less than 20 MB), it can run on any machine from a lowly Raspberry Pi to the largest of servers, in the cloud, on premise or at the edge, on bare metal on VMs or in containers. NATS Servers can cluster together to provide fault-tolerance and scalability also.
+Installing a NATS server  - Supports Docker , Kubernetes , Package Manager, Release Zip etc.,
+Supports OS - MacOS, Linux , Windows , Free BSD
+More details - https://docs.nats.io/running-a-nats-service/introduction/installation
+
+Running and Deploying in using standalone and docker 
+
+![image](https://user-images.githubusercontent.com/13168047/211826571-b864100d-4e93-4a51-a203-9b93b19e7f82.png)
