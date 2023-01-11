@@ -23,7 +23,8 @@ Running and Deploying in using standalone and docker
 
 3. Sample Java code
 
-![image](https://user-images.githubusercontent.com/13168047/211827080-45e10f02-9f5d-4beb-9a41-cfaad7eeb96f.png)
+![image](https://user-images.githubusercontent.com/13168047/211827229-b1dc6724-1527-4987-8087-89a3ac4dcdd4.png)
+
 
 
 
